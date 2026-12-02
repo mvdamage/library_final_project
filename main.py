@@ -100,7 +100,7 @@ class BookDialog(QDialog):
             QMessageBox.warning(
                 self,
                 "Ошибка",
-                "Год — ровно 4 цифры (например, 2026).",
+                "Год должен быть ровно 4 цифры (например, 2026).",
             )
             self.year_edit.setFocus()
             return False
